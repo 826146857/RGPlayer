@@ -30,11 +30,10 @@ public class SettingsActivity extends AppCompatActivity {
     private static volatile int updateGen;
     private static volatile java.net.HttpURLConnection updateConn;
     private static final String[] UPDATE_URLS = {
-            "https://raw.githubusercontent.com/826146857/RGPlayer/main/update.json",
-            "https://gitee.com/Li826146857/RGPlayer/raw/main/update.json"
+            "https://raw.githubusercontent.com/826146857/RGPlayer/main/update.json"
     };
     private static final String UPDATE_DOWNLOAD_BASE =
-            "https://gitee.com/Li826146857/RGPlayer/releases/download/"; 
+            "https://github.com/826146857/RGPlayer/releases/download/";
     private static volatile SettingsActivity ui;
     private static volatile String updateProgressText = "";
     private View backBtn;
